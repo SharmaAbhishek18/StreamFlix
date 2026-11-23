@@ -6,7 +6,7 @@ import lombok.NoArgsConstructor;
 
 @Data
 @NoArgsConstructor
-@AllArgsConstructor
+@AllArgsConstructor 
 public class StreamingResponse {
     private String movieId;       //Presigned HLS MasterPlaylist URL
     private String streamingURL;  // Available qualities
